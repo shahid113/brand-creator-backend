@@ -16,6 +16,7 @@ yarn-error.log*
 *.sqlite
 *.db
 *.db-journal
+seed.sql
 
 # OS generated files
 .DS_Store
